@@ -1,1 +1,0 @@
-C. Obstacle detection and avoidance with Monocular SLAM
