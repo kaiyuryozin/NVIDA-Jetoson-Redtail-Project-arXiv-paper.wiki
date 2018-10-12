@@ -15,5 +15,26 @@ Pixhawk上で、さらに正確な状態推定のために他のセンサ測定�
 
 図2の図は、当社のソフトウェアアーキテクチャを示しています。
 
-![Fig. 1. Our MAV following a trail in a forest.](https://blog-imgs-123.fc2.com/k/a/i/kaiyuryozin/20181012141553acb.png)　![Fig. 2. System diagram.](https://blog-imgs-123.fc2.com/k/a/i/kaiyuryozin/20181012141551d70.png)
+![Fig. 1. Our MAV following a trail in a forest.](https://blog-imgs-123.fc2.com/k/a/i/kaiyuryozin/20181012141553acb.png)　![Fig. 2. System diagram.](https://blog-imgs-123.fc2.com/k/a/i/kaiyuryozin/20181012141551d70.png)  
 
+私たちはPixhawkオートパイロット用のファームウェアとしてオープンソースのPX4フライトスタック[37]を採用しました。
+
+PX4は、さまざまなMAV構成に対して柔軟で堅牢な制御を提供します。
+
+コントローラのテストとデバッグに使用するSITL（software-in-the-loop）シミュレーションが含まれています。
+
+Jetson TX1オンボードアートワークは、MavLinkプロトコルを介してPX4と通信します。
+
+私たちはJetson TX1上でロボットオペレーティングシステム（ROS）とUbuntu Linux4Tegra（L4T）を実行します。
+
+図に示すように、システムは以下のROSノードを使用します。
+
+USBカメラ入力を読み取るGSCam、遠隔操作（訓練中および緊急オーバーライド中）に使用されるXbox /シールドゲームコントローラコマンドを読み取るためのJOY、PX4と通信するためのMAVROS
+
+ビジョン処理は3つのノードによって実行される。
+
+TensorRTランタイムを使用するDNNノードは、Caffe / DIGITSによってトレーニングされたTrailNetを適用します。
+
+オブジェクト検出ノードは、YOLO DNN [36]のバージョンを実行する。
+
+そして第3のノードはDSO視覚オドメトリアルゴリズム[8]を実行し、その出力は障害物の検出と回避のためにカメラ中心の奥行きマップに変換される。
