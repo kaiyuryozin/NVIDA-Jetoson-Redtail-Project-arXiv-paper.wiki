@@ -8,4 +8,6 @@ B. Autonomous trail following
 
 コースは約1.5m幅で、高さは1〜2mの範囲でした。
 
+![Fig9](https://blog-imgs-123.fc2.com/k/a/i/kaiyuryozin/201810121547039fd.png)
+
 以下　翻訳作業中
