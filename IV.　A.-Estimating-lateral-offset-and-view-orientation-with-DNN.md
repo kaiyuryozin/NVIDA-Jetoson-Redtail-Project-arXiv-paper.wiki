@@ -65,3 +65,7 @@ Segway MiniProを使用して、Segwayがトレイルの真ん中に追いつい
 これらの変換のランダムな並べ替えでは、ランダム スケールジッタ（最小：0.9、最大：1.2）、ランダム回転（最大abs角度：15）;およびランダム作物。
 さまざまな損失関数を実験しました。
 次の損失関数を使用して、堅牢な結果が得られました。
+
+![Fig4](https://blog-imgs-123.fc2.com/k/a/i/kaiyuryozin/20181012151321e5a.png)
+
+![Fig5](https://blog-imgs-123.fc2.com/k/a/i/kaiyuryozin/20181012151319ecf.png)
