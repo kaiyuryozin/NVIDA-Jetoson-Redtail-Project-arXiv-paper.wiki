@@ -69,3 +69,6 @@ Segway MiniProを使用して、Segwayがトレイルの真ん中に追いつい
 ![Fig4](https://blog-imgs-123.fc2.com/k/a/i/kaiyuryozin/20181012151321e5a.png)
 
 ![Fig5](https://blog-imgs-123.fc2.com/k/a/i/kaiyuryozin/20181012151319ecf.png)
+
+以下　翻訳作業中
+
