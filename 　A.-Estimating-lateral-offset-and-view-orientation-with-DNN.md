@@ -1,1 +1,0 @@
-A. Estimating lateral offset and view orientation with DNN
