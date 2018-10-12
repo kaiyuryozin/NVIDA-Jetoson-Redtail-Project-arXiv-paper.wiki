@@ -11,4 +11,6 @@ AlexNet [17]、Giusti et al。[13]、5のDNNアーキテクチャ、
 
 アーキテクチャを比較する際のその他の重要な基準には、カテゴリの予測精度、計算効率、電力効率などがあります。
 
+![Fig8](https://blog-imgs-123.fc2.com/k/a/i/kaiyuryozin/201810121547058b3.png)
+
 以下　翻訳作業中
