@@ -4,9 +4,7 @@ VII. ACKNOWLEDGMENT
 
 TRAIL FOLLING のための 様々なDNNの比較。
 
-列は、式（1）からの損失条件（1 /数）、層数（n層）、パラメータ数（nparam）、訓練時間（ttrain）などのカテゴリー数（ncat）を表示します。 PER-FRAME実行時間（トランク）、IDSIAデータセットの精度、
-
-250 M TRAILでの自律性。
+列は、式（1）からの損失条件（1 /数）、層数（n層）、パラメータ数（nparam）、訓練時間（ttrain）などのカテゴリー数（ncat）を表示します。 PER-FRAME実行時間（トランク）、IDSIAデータセットの精度、250 M TRAILでの自律性。
 
 私たちのTRAILNETは、最高の精度を出さない、最も高い自律性の障害物を達成することに注意してください。
 
